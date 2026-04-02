@@ -6,8 +6,8 @@
 
 In rapidly urbanizing environments, people often travel through unfamiliar locations without knowing about recent crimes, disturbances, or disasters. Traditional navigation apps focus on speed and distance but rarely consider safety risks.
 
-**SafeSpace solves this problem** by combining real-time safety alerts, historical risk analysis, and AI-driven threat predictions to help users make safer decisions before entering potentially dangerous areas.
-**SafeSpace** is a real-time safety intelligence platform designed to help individuals, businesses, and institutions stay aware of potential risks in their surroundings.
+**BuzzAlert solves this problem** by combining real-time safety alerts, historical risk analysis, and AI-driven threat predictions to help users make safer decisions before entering potentially dangerous areas.
+**BuzzAlert** is a real-time safety intelligence platform designed to help individuals, businesses, and institutions stay aware of potential risks in their surroundings.
 
 In rapidly urbanizing environments, people often travel through unfamiliar areas without knowledge of recent crimes, disturbances, or disasters. Traditional navigation apps prioritize speed and distance but fail to consider safety.
 
@@ -49,7 +49,7 @@ Most navigation apps focus on shortest or fastest routes and ignore safety risks
 
 ## 💡 Solution
 
-**SafeSpace** provides a smart mobile platform that analyzes real-time and historical data to generate safety insights and alerts.
+**BuzzAlert** provides a smart mobile platform that analyzes real-time and historical data to generate safety insights and alerts.
 
 ### The app helps users:
 
@@ -127,11 +127,11 @@ SafeSpace provides a smart platform that analyzes real-time and historical data 
 ## 🏗 System Architecture
 
 ```
-Mobile App (Flutter / React Native)
+Mobile App (Android)
           │
           ▼
       Backend API
-   (Node.js / Spring Boot)
+   ( Spring Boot)
           │
           ▼
  AI Risk Prediction Engine
@@ -139,7 +139,7 @@ Mobile App (Flutter / React Native)
           │
           ▼
         Database
- (MongoDB / PostgreSQL)
+       (MongoDB)
           │
           ▼
     External Data APIs
@@ -161,11 +161,11 @@ Mobile App (Flutter / React Native)
 ### 🤖 AI & Data Analysis
 
 * Python
-* Scikit-Learn / TensorFlow
+* TensorFlow
 
 ### 🗄 Database
 
-* MongoDB / PostgreSQL
+* MongoDB 
 
 ### 🔗 APIs & Services
 
@@ -178,42 +178,47 @@ Mobile App (Flutter / React Native)
 
 ## 🚀 Installation
 
-### 1. Clone the Repository
+📋 Prerequisites
 
-```bash
-git clone https://github.com/your-username/safespace.git
-cd safespace
-```
+Make sure you have the following installed:
+	•	Android Studio (latest version recommended)
+	•	Android SDK (installed via Android Studio)
+	•	An Android device or emulator
 
-### 2. Install Dependencies
+⸻
 
-#### For React Native:
+⚙️ Installation
+	1.	Clone the repository: 
+          ```https://github.com/your-username/your-repo-name.git```
+          2.	Open the project in Android Studio:
+	•	Launch Android Studio
+	•	Click on “Open”
+	•	Select the cloned project folder
 
-```bash
-npm install
-```
+⸻
 
-#### For Flutter:
+▶️ Running the App
+	1.	Wait for Gradle to sync (this may take a few minutes on first run)
+	2.	Select a device:
+	•	Connect a physical Android device OR
+	•	Start an emulator from Device Manager
+	3.	Click the Run ▶️ button in Android Studio
+                    (or press Shift + F10)
+	4.	The app will build and launch automatically on your selected device
 
-```bash
-flutter pub get
-```
+⸻
 
-### 3. Run the App
+🛠️ Build APK (Optional)
 
-#### React Native:
+To generate an APK:
+	•	Go to Build > Build APK(s)
+	•	The APK will be generated in the /app/build/outputs/apk/ directory
 
-```bash
-npx react-native run-android
-```
+⸻
 
-#### Flutter:
-
-```bash
-flutter run
-```
-
----
+🧠 Notes
+	•	Make sure USB debugging is enabled if using a real device
+	•	First build may take longer due to dependency downloads
 
 ## 📂 Project Structure
 
@@ -269,130 +274,3 @@ Built with the goal of making cities and communities safer using technology.
 To create a world where people can move freely and confidently, empowered by real-time safety intelligence.
 
 ---
-
-
-3. Safety Challenges in Urban & Rural Areas
-Rapid urban expansion and unplanned neighborhoods lack digital monitoring infrastructure, while rural areas often lack any safety alert systems.
-
-4. Navigation Apps Ignore Safety
-Most navigation apps prioritize shortest or fastest routes but fail to warn users about potential safety threats along their path.
-
-💡 Solution
-SafeSpace provides a smart mobile platform that analyzes real-time and historical data to generate safety insights and alerts.
-
-The app helps users:
-
-Receive real-time alerts about nearby incidents
-Identify high-risk areas using safety heatmaps
-Get AI-powered risk predictions
-Navigate through safer routes
-Stay informed about crime trends and disasters
-✨ Key Features
-🚨 Real-Time Safety Alerts
-Instant notifications about crimes, accidents, disturbances, or emergencies near the user’s location.
-
-🗺 Safety Heatmap
-Interactive map highlighting high-risk and low-risk areas.
-
-🤖 AI-Based Risk Prediction
-Machine learning models analyze past data and current conditions to estimate safety risk.
-
-📍 Location-Based Alerts
-Users receive alerts when approaching potentially unsafe areas.
-
-🧭 Safer Route Navigation
-Suggests safer paths instead of only the shortest routes.
-
-👥 Community Reporting
-Users can report incidents, improving the platform's safety intelligence.
-
-📱 App Screens
-Home Dashboard
-Live Safety Map
-Risk Heatmap
-Incident Alerts
-Safe Route Navigation
-Report Incident Screen
-🏗 System Architecture
-Mobile App (Flutter / React Native)
-          │
-          ▼
-      Backend API
-    (Node.js / Spring Boot)
-          │
-          ▼
-   AI Risk Prediction Engine
-        (Python)
-          │
-          ▼
-        Database
-   (MongoDB / PostgreSQL)
-          │
-          ▼
-     External Data APIs
-  Crime Data / Disaster Alerts
-🛠 Tech Stack
-Mobile App
-Flutter
-Backend
-Node.js
-AI & Data Analysis
-Python
-Scikit-Learn / TensorFlow
-Database
-MongoDB
-APIs & Services
-Google Maps / Mapbox API
-Crime Data APIs
-Weather / Disaster APIs
-Push Notifications (Firebase)
-🚀 Installation
-Clone the Repository
-git clone https://github.com/your-username/buzzalert.git
-cd buzzalert
-Install Dependencies
-For React Native:
-
-npm install
-For Flutter:
-
-flutter pub get
-Run the App
-React Native:
-
-npx react-native run-android
-Flutter:
-
-flutter run
-📂 Project Structure
-SafeSpace
-│
-├── mobile-app
-│   ├── screens
-│   ├── components
-│   ├── services
-│   └── navigation
-│
-├── backend
-│   ├── controllers
-│   ├── routes
-│   ├── models
-│   └── services
-│
-├── ai-model
-│   ├── data-processing
-│   └── prediction-model
-│
-└── README.md
-🔮 Future Enhancements
-AI-based crime hotspot prediction
-SOS emergency alert system
-Voice-based safety assistant
-Integration with local police/emergency services
-Offline safety alerts
-Wearable device integration
-📜 License
-This project is licensed under the MIT License.
-
-👥 Team
-Built with the goal of making cities and communities safer using technology.
